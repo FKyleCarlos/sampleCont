@@ -10,7 +10,7 @@ class UserSchema(Schema):
     firstName = str
     lastName = str
     email = str
-    phoneNumber = str
+    number = str
 
 @api.get("/users", response=list[UserSchema])
 def list_users(request):
