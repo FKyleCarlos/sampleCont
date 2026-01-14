@@ -13,7 +13,7 @@ export default function Home() {
             return users;
         }
         else{
-            return "nothing";
+            return "none right now!";
         }
 
     }
